@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-24",
+  "actualizado": "2026-11-25",
   "datos_de_ejemplo": false,
   "avisos": [],
   "avisos_detalle": [],
@@ -11,8 +11,8 @@
         "PCEPILFE"
       ],
       "versiones": {
-        "PCEPI": "2026-10-29 07:43:37-05",
-        "PCEPILFE": "2026-10-29 07:43:35-05"
+        "PCEPI": "2026-11-25 07:42:50-06",
+        "PCEPILFE": "2026-11-25 07:42:53-06"
       }
     }
   }
