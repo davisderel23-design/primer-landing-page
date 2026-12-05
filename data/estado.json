@@ -1,16 +1,8 @@
 {
   "actualizado": "2026-12-04",
   "datos_de_ejemplo": false,
-  "avisos": [
-    "No se pudo actualizar «Inflación» desde el 4 de diciembre de 2026. Se muestra el último dato disponible."
-  ],
-  "avisos_detalle": [
-    {
-      "indicador": "Inflación",
-      "desde": "2026-12-04",
-      "detalle": "CPIAUCNS: HTTPError 502"
-    }
-  ],
+  "avisos": [],
+  "avisos_detalle": [],
   "fuentes": {
     "Inflación PCE": {
       "fuente": "BEA vía FRED (Fed de St. Louis)",
